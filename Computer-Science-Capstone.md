@@ -1,8 +1,6 @@
-# Computer Science Capstone
+Author: ***Joseph Curtis***
 
 Western Governors University C964
-
-Author: _Joseph Curtis_
 
 # List of Abbreviations
 
