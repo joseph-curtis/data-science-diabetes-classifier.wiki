@@ -342,65 +342,65 @@ stepwise manner.
 
 1.  Business Understanding:
 
--   Define the objectives and requirements from a business perspective.
+    -   Define the objectives and requirements from a business perspective.
 
--   Translate these objectives into a data analytics problem definition.
-    This will focus on predicting diabetes risk among patients.
+    -   Translate these objectives into a data analytics problem definition.
+        This will focus on predicting diabetes risk among patients.
 
 2.  Data Understanding:
 
--   Explore the integrated dataset to get an overview of the data,
-    issues in quality, and discover the preliminary insights.
+    -   Explore the integrated dataset to get an overview of the data,
+        issues in quality, and discover the preliminary insights.
 
--   Assess the distribution and relationship of key features related to
-    diabetes risk.
+    -   Assess the distribution and relationship of key features related to
+        diabetes risk.
 
 3.  Data Preparation:
 
--   Clean the features as needed (handling missing values and outliers)
-    and further transform the features through scaling and encoding, if
-    required, to make the data ready for modeling.
+    -   Clean the features as needed (handling missing values and outliers)
+        and further transform the features through scaling and encoding, if
+        required, to make the data ready for modeling.
 
--   Split the data into training and testing sets in a way that allows
-    training the model on one subset of the data and testing it with
-    another unseen subset for validation.
+    -   Split the data into training and testing sets in a way that allows
+        training the model on one subset of the data and testing it with
+        another unseen subset for validation.
 
 4.  Modeling:
 
--   Select Logistic Regression and Random Forests as the initial machine
-    learning algorithms for comparison due to their suitability for
-    binary classification problems.
+    -   Select Logistic Regression and Random Forests as the initial machine
+        learning algorithms for comparison due to their suitability for
+        binary classification problems.
 
--   Train both models on the training dataset, adjusting parameters
-    through grid search and cross-validation to find the optimal model
-    configurations.
+    -   Train both models on the training dataset, adjusting parameters
+        through grid search and cross-validation to find the optimal model
+        configurations.
 
 5.  Evaluation:
 
--   The models should be evaluated for accuracy, precision, recall, and
-    F1 score in binary classification problems using the testing
-    dataset.
+    -   The models should be evaluated for accuracy, precision, recall, and
+        F1 score in binary classification problems using the testing
+        dataset.
 
--   Use confusion matrices to analyze the models\' performance in
-    correctly predicting diabetes risk and minimizing false negatives.
+    -   Use confusion matrices to analyze the models\' performance in
+        correctly predicting diabetes risk and minimizing false negatives.
 
--   With the evaluation metrics, compare the performance of the Logistic
-    Regression and Random Forest models to select the most effective
-    algorithm.
+    -   With the evaluation metrics, compare the performance of the Logistic
+        Regression and Random Forest models to select the most effective
+        algorithm.
 
 6.  Deployment:
 
--   Finalize the model that demonstrates the best performance in
-    accurately predicting at-risk patients.
+    -   Finalize the model that demonstrates the best performance in
+        accurately predicting at-risk patients.
 
--   Implement this developed model into a user- friendly interface or
-    tool that will allow medical staff at Docs'R'Us to enter patient
-    health indicators and get predictions on diabetes risk.
+    -   Implement this developed model into a user- friendly interface or
+        tool that will allow medical staff at Docs'R'Us to enter patient
+        health indicators and get predictions on diabetes risk.
 
--   Develop a deployment plan that includes training medical staff on
-    how to use the tool effectively and a maintenance plan to regularly
-    update the model based on new data or changes in predictive
-    variables.
+    -   Develop a deployment plan that includes training medical staff on
+        how to use the tool effectively and a maintenance plan to regularly
+        update the model based on new data or changes in predictive
+        variables.
 
 This implementation plan focuses on the machine learning aspect of the
 project, which gives a clear step-by-step systematic approach to how a
@@ -431,39 +431,39 @@ working, efficient machine learning solution.
 
 1.  **During Data Preparation:**
 
--   Consistency Checks: Apply consistency checks to ensure that the data
-    transformations and cleaning procedures apply to the dataset without
-    causing any errors or biases.
+    -   Consistency Checks: Apply consistency checks to ensure that the data
+        transformations and cleaning procedures apply to the dataset without
+        causing any errors or biases.
 
--   Data Type and Range Verification: Check that the converted data
-    types are correct. Verify that all numeric values fall within the
-    expected ranges post-transformation (such as age and BMI).
+    -   Data Type and Range Verification: Check that the converted data
+        types are correct. Verify that all numeric values fall within the
+        expected ranges post-transformation (such as age and BMI).
 
 2.  **Modeling Phase:**
 
--   Code Review: Conduct code reviews at various stages of model
-    development to ensure that the implementation aligns with project
-    specifications and machine learning best practices.
+    -   Code Review: Conduct code reviews at various stages of model
+        development to ensure that the implementation aligns with project
+        specifications and machine learning best practices.
 
--   Unit Testing: Write and run unit tests on functions that process
-    data and scripts that train the model using those functions to
-    verify each component\'s proper behavior in isolation.
+    -   Unit Testing: Write and run unit tests on functions that process
+        data and scripts that train the model using those functions to
+        verify each component\'s proper behavior in isolation.
 
--   Integration Testing: After unit testing, the next step is
-    integration testing. This is carried out to ensure that the pipeline
-    of data processing and modeling steps is working together to churn
-    out output without any hiccups.
+    -   Integration Testing: After unit testing, the next step is
+        integration testing. This is carried out to ensure that the pipeline
+        of data processing and modeling steps is working together to churn
+        out output without any hiccups.
 
 3.  **Before Deployment:**
 
--   System Testing: The system tests of the machine learning solution
-    will be done with the included interface or tool for the medical
-    staff to ensure it meets all the specifications and requirements.
+    -   System Testing: The system tests of the machine learning solution
+        will be done with the included interface or tool for the medical
+        staff to ensure it meets all the specifications and requirements.
 
--   Performance Testing: The model will be tested for performance
-    analysis under different loads, focusing on the prediction speed and
-    resource utilization. This will ensure that the tool can handle the
-    expected volume of queries efficiently.
+    -   Performance Testing: The model will be tested for performance
+        analysis under different loads, focusing on the prediction speed and
+        resource utilization. This will ensure that the tool can handle the
+        expected volume of queries efficiently.
 
 ### Validation Method
 
@@ -478,15 +478,15 @@ set number of folds. The process follows these steps:
 
 2.  **Model Training and Validation Loop:** For each fold:
 
--   Treat the current fold as the testing set, and the remaining
-    *k-minus-one*-fold as the training set.
+    -   Treat the current fold as the testing set, and the remaining
+        *k-minus-one*-fold as the training set.
 
--   Train the model on the *k-minus-one* training folds.
+    -   Train the model on the *k-minus-one* training folds.
 
--   Validate the model on the current testing fold.
+    -   Validate the model on the current testing fold.
 
--   Record the model\'s performance metrics (accuracy, precision,
-    recall, F1 score, etc.) for this iteration.
+    -   Record the model\'s performance metrics (accuracy, precision,
+        recall, F1 score, etc.) for this iteration.
 
 3.  **Aggregation of Results:** After cycling through all *k*-folds,
     aggregate the performance metrics from each iteration to compute the
