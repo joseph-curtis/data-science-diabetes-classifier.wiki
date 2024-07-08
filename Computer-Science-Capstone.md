@@ -50,7 +50,7 @@ teams navigate the complexity of extracting valuable insights from large
 data sets across multiple industries and functions.
 
 **Hypertension**
-High Blood Pressure --- a condition where the blood pressure in the
+High Blood Pressure; a condition where the blood pressure in the
 arteries is persistently elevated. Hypertension often occurs alongside
 diabetes and can exacerbate its complications.
 
@@ -407,7 +407,7 @@ project, which gives a clear step-by-step systematic approach to how a
 prediction tool that meets the needs of clients for the early
 identification of risk for diabetes can be developed. By adhering to the
 CRISP-DM methodology, progress in this project is going to be
-systematic---from understanding the business problem to deploying a
+systematic: from understanding the business problem to deploying a
 working, efficient machine learning solution.
 
 ## Timeline
@@ -531,23 +531,17 @@ Estimated cost: \$300 per month.
 
 Data Scientists: Carries out the preparations for data, model building,
 and evaluation.
-
 -   Timeframe: 3 months
-
 -   Estimated Monthly Cost: \$10,000
 
 Software Developers: Responsible for the development of the user
 interface and embedding the developed model into the application.
-
 -   Timeframe: 2 months
-
 -   Estimated Monthly Cost: \$8,000
 
 Project Manager: Oversees the project to ensure timely completion and
 quality.
-
 -   Timeframe: 4 months
-
 -   Estimated Monthly Cost: \$9,000
 
 ### Environment Costs
@@ -643,7 +637,7 @@ and optimize the dataset to be able to apply machine learning methods to
 analyze it.
 
 To summarize, the solution involved developing and comparing two machine
-learning models --- logistic regression and random forests. Thus, the
+learning models: logistic regression and random forests. Thus, the
 models trained on the preprocessed data aimed to predict the probability
 of developing diabetes. To evaluate the results' quality and comparing
 the accuracy of the predictions and identifying the balance between
