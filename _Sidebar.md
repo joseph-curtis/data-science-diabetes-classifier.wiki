@@ -1,6 +1,6 @@
 # Table of Contents
 
-  * [List of Abbreviations](#list-of-abbreviations)
+  * [List of Abbreviations](https://github.com/joseph-curtis/data-science-diabetes-classifier/wiki/Computer-Science-Capstone#list-of-abbreviations)
   * [Glossary](#glossary)
   * [A. Letter of Transmittal](#a.-letter-of-transmittal)
   * [B. Project Proposal Plan](#b.-project-proposal-plan)
