@@ -833,7 +833,9 @@ thirteen "buckets" spanning approximately five years each.
 
 ### Figure A
 
-![Figure_A.png](Figure_A.png)
+<a href="https://i.ibb.co/hZCGLpr/Figure-A.png">
+<img src="https://i.ibb.co/hZCGLpr/Figure-A.png" width="413" height="318" alt="Figure A (histogram)" title="Figure A (histogram)">
+</a>
 
 The next visualization (*Figure A*) is a histogram showing the age
 distribution of the combined datasets. Note that category 10, or the age
@@ -842,7 +844,9 @@ represented in the data is between 65 and 69 years old).
 
 ###  Figure B
 
-![Figure_B.png](Figure_B.png)
+<a href="https://i.ibb.co/QHnVtvs/Figure-B.png">
+<img src="https://i.ibb.co/QHnVtvs/Figure-B.png" width="413" height="318" alt="Figure B (bar graph)" title="Figure B (bar graph)">
+</a>
 
 Next, we show the distributions of General Health Ratings, and the
 differences between Diabetic and non-diabetic populations (*Figure B*).
@@ -856,7 +860,9 @@ individuals based on their diabetes condition.
 
 ### Figure C
 
-![Figure_C.png](Figure_C.png)
+<a href="https://i.ibb.co/q715HyQ/Figure-C.png">
+<img src="https://i.ibb.co/q715HyQ/Figure-C.png" width="401" height="344" alt="Figure C (scattergram)" title="Figure C (scattergram)">
+</a>
 
 Lastly, we show a scattergram (*Figure C*) showing the averages of
 General Health scores per Age Category. Diabetics are compared to those
@@ -895,7 +901,9 @@ Colab notebook only requests data stored on Kaggle's servers.
 Wait for several seconds, then you will see the patient health form
 displayed (scroll back up to the beginning):
 
-![patient_health_form.png](patient_health_form.png)
+<a href="https://i.ibb.co/v4vjxXK/patient-health-form.png">
+<img src="https://i.ibb.co/qYFrMJP/patient-health-form.png" alt="Patient Health Form" title="Patient Health Form">
+</a>
 
 Enter patient data to predict risk of diabetes. Use the dropdown menu to
 select patient sex, slider bars to enter numerical data, and radio
@@ -935,7 +943,9 @@ Outcome Prediction" section.
 Wait for several seconds, then you will see the patient health form
 displayed (scroll back up to the beginning):
 
-![patient_health_form.png](patient_health_form.png)
+<a href="https://i.ibb.co/v4vjxXK/patient-health-form.png">
+<img src="https://i.ibb.co/qYFrMJP/patient-health-form.png" alt="Patient Health Form" title="Patient Health Form">
+</a>
 
 Enter patient data to predict risk of diabetes. Use the dropdown menu to
 select patient sex, slider bars to enter numerical data, and radio
@@ -966,7 +976,9 @@ to a Google account to run the notebook.
 From here, follow the directions laid out in the previous section ([Open
 in Google Colaboratory](#open-in-google-colaboratory)) as normal.
 
-![Kaggle_open_in_colab.png](Kaggle_open_in_colab.png)
+<a href="https://i.ibb.co/Bg1gZcp/Kaggle-open-in-colab.png">
+<img src="https://i.ibb.co/8jhj5NC/Kaggle-open-in-colab.png" alt="Kaggle- Open in Colab" title="Kaggle- Open in Colab">
+</a>
 
 ### Example
 
